@@ -1,0 +1,9 @@
+@import "../index.css";
+
+.form-container {
+    max-width: 30rem;
+    width: 100%;
+    background: var(--white);
+    border-radius: .5rem;
+    padding: 2rem;
+}
