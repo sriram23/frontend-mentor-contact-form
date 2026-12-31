@@ -63,6 +63,12 @@
 .radio-element input {
     margin-right: 1rem;
     cursor: inherit;
+    accent-color: var(--green-600);
+}
+
+.active-radio {
+    color: var(--green-600);
+    background: var(--green-200);
 }
 
 .checkbox-container {
@@ -72,6 +78,10 @@
 
 .checkbox-container label {
     margin-left: 1rem;
+}
+
+.checkbox-container input {
+    accent-color: var(--green-600);
 }
 
 .submit-button-container {
