@@ -5,5 +5,85 @@
     width: 100%;
     background: var(--white);
     border-radius: .5rem;
-    padding: 2rem;
+    padding: 1rem 2rem;
+}
+
+.name-container {
+    display: flex;
+}
+.name-container .input-container {
+    flex: 1;
+}
+
+.first-name {
+    margin-right: .25rem;
+}
+.last-name {
+    margin-left: .25rem;
+}
+.input-container {
+    display: flex;
+    flex-direction: column;
+    padding: .5rem 0;
+}
+
+.input-container label {
+    margin-bottom: .5rem;
+}
+
+.input-container input {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--grey-500);
+}
+
+.input-container textarea {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--grey-500);
+}
+
+.radio-container {
+    margin: 1rem 0;
+    display: flex;
+    cursor: pointer;
+}
+
+.radio-element {
+    flex: 1;
+    padding: .5rem;
+    margin-right: 1rem;
+    border: 1px solid var(--grey-500);
+    border-radius: .5rem;
+}
+.radio-element label {
+    cursor: inherit;
+}
+
+.radio-element input {
+    margin-right: 1rem;
+    cursor: inherit;
+}
+
+.checkbox-container {
+    display: flex;
+    margin: 1rem 0;
+}
+
+.checkbox-container label {
+    margin-left: 1rem;
+}
+
+.submit-button-container {
+    width: 100%;
+    margin: 1rem 0;
+}
+
+.submit-button-container button {
+    background: var(--green-600);
+    border: unset;
+    color: var(--white);
+    width: 100%;
+    padding: 1rem 0;
+    border-radius: .5rem;
 }
