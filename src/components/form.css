@@ -87,3 +87,10 @@
     padding: 1rem 0;
     border-radius: .5rem;
 }
+
+
+.error-message {
+    color: var(--red);
+    margin-top: .5rem;
+    font-size: .75rem;
+}
