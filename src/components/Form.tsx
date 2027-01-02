@@ -53,6 +53,7 @@ const Form = () => {
             return
         }
         setErrors({})
+        setFormData(initialFormValue)
         setShowToast(true)
         setTimeout(()=> setShowToast(false), 5000)
         console.log("Form submitted successfully! ", result.data)
