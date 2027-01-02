@@ -1,0 +1,27 @@
+@import "../index.css";
+
+.toast-main-container {
+    background: var(--grey-900);
+    color: var(--white);
+    padding: 1rem;
+    border-radius: .5rem;
+}
+
+.toast-title-container {
+    display: flex;
+    margin: unset;
+}
+
+.toast-title-container img {
+    margin: .75rem .5rem;
+}
+
+.toast-title-container h2 {
+    font-size: 1rem;
+    margin-bottom: .5rem;
+}
+
+.toast-message {
+    font-size: .9rem;
+    color: var(--grey-500);
+}

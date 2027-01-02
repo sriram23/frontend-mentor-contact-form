@@ -33,13 +33,13 @@
 
 .input-container input {
     padding: 0.5rem;
-    border-radius: 0.5rem;
+    border-radius: 0.25rem;
     border: 1px solid var(--grey-500);
 }
 
 .input-container textarea {
     padding: 0.5rem;
-    border-radius: 0.5rem;
+    border-radius: 0.25rem;
     border: 1px solid var(--grey-500);
 }
 
@@ -73,7 +73,7 @@
 
 .checkbox-container {
     display: flex;
-    margin: 1rem 0;
+    margin-top: 1rem;
 }
 
 .checkbox-container label {
@@ -96,6 +96,11 @@
     width: 100%;
     padding: 1rem 0;
     border-radius: .5rem;
+    cursor: pointer;
+}
+
+.submit-button-container button:hover {
+    background: var(--green-dark);
 }
 
 
@@ -103,4 +108,23 @@
     color: var(--red);
     margin-top: .5rem;
     font-size: .75rem;
+}
+
+.error-fields {
+    border: 1px solid var(--red) !important;
+}
+
+.toast-container {
+    position: fixed;
+    top: .25rem;
+    right: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+}
+
+@media screen and (max-width: 425px) {
+    .name-container {
+        flex-direction: column;
+    }
 }
