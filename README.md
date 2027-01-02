@@ -33,15 +33,23 @@ Users should be able to:
 ### Screenshot
 
 __Desktop View__
+
 ![Desktop View](./screenshots/contact-form.png)
 
 __Error State__
+
 ![Error State](./screenshots/contact-form-error-state.png)
 
 __With Data__
+
 ![With Data](./screenshots/contact-form-with-values.png)
 
+__With Success Notification__
+
+![Success notification](./screenshots/contact-form-success-toast.png)
+
 __Mobile View__
+
 ![Mobile View](./screenshots/contact-form-mobile-view.png)
 
 ### Links
