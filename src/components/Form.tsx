@@ -99,7 +99,7 @@ const Form = () => {
                 {errors.message && <span className="error-message">{errors.message}</span>}
             </div>
             <div className="checkbox-container">
-                <input type="checkbox" onChange={() => formValueChange('consent', !formData.consent)} name="consent" id="consent" />
+                <input checked={formData.consent} type="checkbox" onChange={() => formValueChange('consent', !formData.consent)} name="consent" id="consent" />
                 <label htmlFor="consent">I consent to being contacted by the team <sup>*</sup></label>
             </div>
             {errors.consent && <span className="error-message">{errors.consent}</span>}
